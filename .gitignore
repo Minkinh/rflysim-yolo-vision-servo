@@ -1,0 +1,20 @@
+# ---- 训练环境与依赖（体积大、可重建）----
+.venv/
+yolov5/
+__pycache__/
+*.pyc
+.infos/
+
+# ---- 训练产物与临时文件 ----
+data.yaml
+runs/*
+!runs/rfly_balloon_v5s/
+!runs/rfly_balloon_v5s/**
+*.cache
+
+# ---- 数据集（若要随仓库发布，删掉本节）----
+balloon_dataset/
+sample_dataset/
+
+# ---- 验证输出 ----
+output_test_01/
